@@ -3,8 +3,10 @@ import React from 'react';
 const featured = {
   title: 'HomeGuard — Home Security & Fire Safety System',
   tag: 'Final Project · Completed',
-  intro:
-    'My final-year capstone project for the NZ Diploma in Engineering (Electronic Engineering). I took it from idea to a working product: system design, a custom printed circuit board, firmware, enclosure and a live web dashboard, finishing with a live demo at my final presentation in November 2026.',
+  intro: [
+    'HomeGuard is an all-in-one home safety device. It watches for intruders, gas leaks, smoke and fire, sounds a loud alarm on the spot and sends an alert straight to your phone, so you know something is wrong even when you are away from home. A built-in camera captures what triggered the alarm, and an SOS button sends an emergency alert to your phone with one press.',
+    'I built it as my final-year capstone for the NZ Diploma in Engineering (Electronic Engineering), taking it from idea to a working product (system design, custom circuit board, firmware, enclosure and web dashboard) and demonstrated it live at my final presentation in November 2026.',
+  ],
   highlights: [
     'Designed a custom printed circuit board (PCB) in Altium, had it manufactured by JLCPCB, then soldered, assembled and tested the board myself.',
     'ESP32 microcontroller reads a PIR (passive infrared) motion sensor, an MQ-2 gas/smoke sensor, an infrared flame sensor and a DHT22 temperature and humidity sensor.',
@@ -43,7 +45,9 @@ export default function Projects() {
           <h2 className="card-title accent-green">{featured.title}</h2>
           <span className="pill">{featured.tag}</span>
         </div>
-        <p>{featured.intro}</p>
+        {featured.intro.map((para) => (
+          <p key={para}>{para}</p>
+        ))}
 
         <div className="featured-media">
           <figure className="media-item media-video">
