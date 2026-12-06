@@ -3,7 +3,7 @@ import React, { useState } from 'react';
 const COMMENTS = [
   { key: 'mom', label: 'my mom', quote: '"I am so proud of you"', accent: 'yellow' },
   { key: 'friend', label: 'my friend', quote: '"She won\'t be coming with us. She has to go play touch rugby"', accent: 'rose' },
-  { key: 'dad', label: 'my dad', quote: '"Find a husband!"', accent: 'blue' },
+  { key: 'dad', label: 'my dad', quote: '"Can you fix my phone?"', accent: 'blue' },
   { key: 'gemini', label: 'Gemini', quote: '"You are fit, strong, and smart!"', accent: 'green' },
   { key: 'landlord', label: 'landlord', quote: '"I guess you are going to the gym now?"', accent: 'purple' },
 ];
