@@ -25,20 +25,21 @@ const featured = {
 
 const projects = [
   {
-    title: 'CP2102 USB-to-UART Adapter Board',
-    tag: 'PCB Design · DE5414',
+    title: 'Altium Designer Practice: CP2102 USB-to-UART Board',
+    tag: 'Course Lab · DE5414',
     description:
-      'A compact USB-to-serial adapter built around the Silicon Labs CP2102 chip, which lets a computer talk to microcontrollers such as an ESP32 or Arduino. I drew the schematic and laid out the board in Altium Designer for my Electronic Manufacturing course.',
+      'A course lab where I learned the full PCB design workflow in Altium Designer by recreating my lecturer\'s USB-to-serial adapter board, based on the CP2102 chip.',
     highlights: [
-      'Protection diodes on the USB data lines, power rails and TX/RX pins to guard against electrostatic discharge.',
-      'Decoupling capacitors placed close to the chip, and a ground pour across the board for a clean, low-noise return path.',
-      'Clearly labelled 5-pin header (3V3, GND, TXD, RXD, 5V) so it connects easily to any microcontroller board.',
+      'Drawing schematics: placing components, wiring connections and using power ports and net labels.',
+      'Assigning component footprints and turning the schematic into a PCB layout.',
+      'Placing parts, routing traces and adding a ground pour on a two-layer board.',
+      'Understanding why USB circuits use protection diodes and decoupling capacitors.',
     ],
     images: [
       { src: '/cp2102-schematic.png', alt: 'Altium schematic of the CP2102 USB-to-UART adapter with USB connector, protection diodes and output header' },
       { src: '/cp2102-pcb.png', alt: 'Altium PCB layout of the CP2102 adapter board with USB connector on the left and 5-pin header on the right' },
     ],
-    skills: ['Altium Designer', 'Schematic Capture', 'PCB Layout', 'USB / UART', 'ESD Protection'],
+    skills: ['Altium Designer', 'Schematic Capture', 'PCB Layout'],
   },
   {
     title: 'Simple Amplifier Design',
