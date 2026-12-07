@@ -16,6 +16,7 @@ const featured = {
   ],
   skills: ['ESP32', 'Altium PCB Design', 'C/C++', 'Python & Flask', 'Sensors', 'Soldering', '3D Printing', 'Testing & Debugging'],
   video: { src: '/homeguard-demo.mp4', poster: '/homeguard-demo-poster.jpg' },
+  presentation: { src: '/homeguard-presentation.mp4', poster: '/homeguard-presentation-poster.jpg' },
   photos: [
     { src: '/homeguard-front.jpg', alt: 'Finished HomeGuard unit in its orange enclosure, LCD showing Standby and 25.2°C, with the dashboard on a laptop behind' },
     { src: '/homeguard-inside.jpg', alt: 'Inside the HomeGuard enclosure: the custom PCB with the ESP32, relay module and sensor wiring' },
@@ -69,6 +70,18 @@ export default function Projects() {
             </figure>
           ))}
         </div>
+
+        <figure className="media-item presentation-media">
+          <video
+            src={featured.presentation.src}
+            poster={featured.presentation.poster}
+            controls
+            playsInline
+            preload="none"
+            className="project-video"
+          />
+          <figcaption>Presenting HomeGuard to the assessment panel, 25 November 2026 (first 2 minutes)</figcaption>
+        </figure>
 
         <ul className="highlight-list">
           {featured.highlights.map((item) => (

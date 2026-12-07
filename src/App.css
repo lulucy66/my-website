@@ -497,3 +497,6 @@
   .featured-media { grid-template-columns: 1fr; }
   .champion-card { grid-template-columns: 1fr; }
 }
+
+.presentation-media { max-width: 640px; margin: 0 0 18px; }
+.presentation-media .project-video { max-height: none; aspect-ratio: 16 / 9; }
