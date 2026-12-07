@@ -521,3 +521,19 @@
 .board-title { color: var(--text); font-size: 1rem; margin: 10px 0 4px; }
 .board-note { color: var(--text-muted); font-size: 0.92rem; margin: 0 0 8px; }
 .design-images:has(> a:only-child) { grid-template-columns: 1fr; max-width: 620px; }
+
+.featured-home { margin-bottom: 28px; padding: 0; overflow: hidden; }
+.featured-home-link {
+  display: grid;
+  grid-template-columns: minmax(200px, 1fr) 1.6fr;
+  gap: 20px;
+  align-items: center;
+  color: inherit;
+  text-decoration: none;
+  padding: 18px;
+}
+.featured-home-img { width: 100%; border-radius: var(--radius-sm); display: block; }
+.featured-home .eyebrow { margin: 0 0 4px; }
+.featured-home-more { color: var(--green); font-weight: 700; font-size: 0.92rem; }
+.featured-home-link:hover .featured-home-more { text-decoration: underline; }
+@media (max-width: 720px) { .featured-home-link { grid-template-columns: 1fr; } }

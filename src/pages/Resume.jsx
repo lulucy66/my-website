@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from '../router.jsx';
 
 export default function Resume() {
   return (
@@ -18,21 +19,45 @@ export default function Resume() {
       <section className="card resume-section accent-border-blue">
         <h2 className="card-title accent-blue">Career Objective</h2>
         <p>
-          Collaborative and motivated electronics student (NZSE Level 6) seeking an entry-level role or
-          internship. Passionate about applying hands-on technical skills to solve real-world problems.
-          Proven track record of strong interpersonal skills and team leadership across diverse roles,
-          with a commitment to fostering positive and energetic team cultures.
+          Electronics engineering graduate (NZ Diploma in Engineering, Level 6) seeking an entry-level role in
+          electronics, embedded systems or hardware testing. Hands-on experience taking a project from schematic
+          and custom PCB to a working product demonstrated live. A strong communicator and team player, shaped by
+          years in fast-paced, customer-facing and team-based roles.
         </p>
       </section>
 
       <section className="card resume-section accent-border-green">
         <h2 className="card-title accent-green">Education</h2>
-        <p className="entry-title">NZ Diploma in Engineering (Electronics Strand)</p>
-        <p className="entry-meta">New Zealand Skills and Education Group (NZSE), Auckland | Feb 2025 – Present</p>
+        <p className="entry-title">New Zealand Diploma in Engineering (Electronic Engineering), Level 6</p>
+        <p className="entry-meta">New Zealand Skills and Education Group (NZSE), Auckland | Feb 2025 – Nov 2026</p>
         <ul>
-          <li>Completed courses in Mathematics, Electronic Fundamentals, and Electronic Principles (all passed and above 80%)</li>
-          <li>Currently studying Engineering Drawing and Python Programming</li>
-          <li>Ranked among top students in the class</li>
+          <li>
+            Final project: HomeGuard home security and fire safety system, demonstrated live to the assessment
+            panel (see <Link to="/projects">Projects</Link>).
+          </li>
+          <li>
+            Courses include Microcontrollers, Electronic Manufacturing, Engineering Management, Electronic
+            Fundamentals, Electronic Principles, Mathematics, Engineering Drawing and Python Programming.
+          </li>
+          <li>Passed first-year core courses with marks above 80%; ranked among the top students in the class.</li>
+        </ul>
+      </section>
+
+      <section className="card resume-section accent-border-purple">
+        <h2 className="card-title accent-purple">Projects</h2>
+
+        <p className="entry-title">HomeGuard: Home Security &amp; Fire Safety System | Final Project, 2026</p>
+        <ul>
+          <li>Designed a custom PCB in Altium Designer, had it manufactured by JLCPCB, then soldered, assembled and tested it.</li>
+          <li>ESP32 reads motion, gas/smoke, flame and temperature/humidity sensors; drives an LCD, buzzer alarm and relay-controlled fan.</li>
+          <li>ESP32-CAM snapshots on alarm, Telegram alerts to phone and a Python Flask web dashboard.</li>
+          <li>Designed the 3D-printed enclosure and demonstrated the working system live at the final presentation.</li>
+        </ul>
+
+        <p className="entry-title">PCB Design and Soldering Practice | Course Labs</p>
+        <ul>
+          <li>Drew schematics and PCB layouts in Altium for a CP2102 USB-to-UART adapter and a USB-to-RS-232 console adapter (RJ45).</li>
+          <li>Hand-soldered a surface-mount practice board with fine-pitch QFP chips, SOIC ICs and small SMD parts.</li>
         </ul>
       </section>
 
@@ -62,10 +87,14 @@ export default function Resume() {
       <section className="card resume-section accent-border-rose">
         <h2 className="card-title accent-rose">Skills</h2>
         <dl className="skills-list">
-          <dt>Technical</dt>
-          <dd>Basic circuit analysis, soldering, digital/analog electronics, multimeter and oscilloscope usage</dd>
-          <dt>Programming &amp; Tools</dt>
-          <dd>Python, C, Excel, Engineering drawing tools, Altium, LTSpice</dd>
+          <dt>Hardware</dt>
+          <dd>PCB design (Altium Designer), schematic capture, through-hole and SMD soldering, circuit analysis, analog and digital electronics</dd>
+          <dt>Embedded &amp; Programming</dt>
+          <dd>ESP32 and Arduino (C/C++), PlatformIO, Python (Flask), sensor interfacing</dd>
+          <dt>Lab Tools</dt>
+          <dd>Multimeter, oscilloscope, bench power supply, LTspice simulation, 3D printing</dd>
+          <dt>Software</dt>
+          <dd>Altium Designer, LTspice, VS Code, Excel, engineering drawing tools</dd>
           <dt>Soft Skills</dt>
           <dd>Team leadership, culture building, interpersonal communication, adaptability</dd>
         </dl>
