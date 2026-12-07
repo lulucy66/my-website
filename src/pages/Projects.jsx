@@ -17,6 +17,14 @@ const featured = {
   skills: ['ESP32', 'Altium PCB Design', 'C/C++', 'Python & Flask', 'Sensors', 'Soldering', '3D Printing', 'Testing & Debugging'],
   video: { src: '/homeguard-demo.mp4', poster: '/homeguard-demo-poster.jpg' },
   presentation: { src: '/homeguard-presentation.mp4', poster: '/homeguard-presentation-poster.jpg' },
+  firstDesign: {
+    title: 'First design: with battery backup',
+    note: 'My original board kept the system running during a power cut: LM2596 buck converters, a TP4056 charger for a Li-ion cell and an MT3608 boost converter, with Schottky diodes switching between mains and battery. For the final build I simplified the power stage to a single 5 V adapter.',
+    images: [
+      { src: '/homeguard-v1-schematic.png', alt: 'Schematic of the first HomeGuard board with battery backup power stage and ESP32' },
+      { src: '/homeguard-v1-pcb.png', alt: 'PCB layout of the first HomeGuard board' },
+    ],
+  },
   photos: [
     { src: '/homeguard-front.jpg', alt: 'Finished HomeGuard unit in its orange enclosure, LCD showing Standby and 25.2°C, with the dashboard on a laptop behind' },
     { src: '/homeguard-inside.jpg', alt: 'Inside the HomeGuard enclosure: the custom PCB with the ESP32, relay module and sensor wiring' },
@@ -25,19 +33,26 @@ const featured = {
 
 const projects = [
   {
-    title: 'Altium Designer Practice: CP2102 USB-to-UART Board',
-    tag: 'Course Lab · DE5414',
-    description:
-      'A course lab where I learned the full PCB design workflow in Altium Designer by recreating my lecturer\'s USB-to-serial adapter board, based on the CP2102 chip.',
-    highlights: [
-      'Drawing schematics: placing components, wiring connections and using power ports and net labels.',
-      'Assigning component footprints and turning the schematic into a PCB layout.',
-      'Placing parts, routing traces and adding a ground pour on a two-layer board.',
-      'Understanding why USB circuits use protection diodes and decoupling capacitors.',
-    ],
-    images: [
-      { src: '/cp2102-schematic.png', alt: 'Altium schematic of the CP2102 USB-to-UART adapter with USB connector, protection diodes and output header' },
-      { src: '/cp2102-pcb.png', alt: 'Altium PCB layout of the CP2102 adapter board with USB connector on the left and 5-pin header on the right' },
+    title: 'Altium Designer Practice',
+    tag: 'Course Labs · DE5414',
+    description: 'PCB practice boards from my Electronic Manufacturing course, drawn and laid out in Altium Designer.',
+    boards: [
+      {
+        name: 'CP2102 USB-to-UART Adapter',
+        note: 'USB-to-serial adapter with protection diodes and a 5-pin header.',
+        images: [
+          { src: '/cp2102-schematic.png', alt: 'Schematic of the CP2102 USB-to-UART adapter' },
+          { src: '/cp2102-pcb.png', alt: 'PCB layout of the CP2102 USB-to-UART adapter' },
+        ],
+      },
+      {
+        name: 'USB-to-RS-232 Console Adapter (RJ45)',
+        note: 'CP2102 USB-to-UART chip plus an RS-232 transceiver, with an RJ45 console port.',
+        images: [
+          { src: '/rs232-schematic.png', alt: 'Schematic of the USB-to-RS-232 console adapter with CP2102, RS-232 transceiver and RJ45 jack' },
+          { src: '/rs232-pcb.png', alt: 'PCB layout of the USB-to-RS-232 console adapter' },
+        ],
+      },
     ],
     skills: ['Altium Designer', 'Schematic Capture', 'PCB Layout'],
   },
@@ -105,6 +120,17 @@ export default function Projects() {
             <li key={item}>{item}</li>
           ))}
         </ul>
+        <div className="board-block">
+          <h3 className="board-title">{featured.firstDesign.title}</h3>
+          <p className="board-note">{featured.firstDesign.note}</p>
+          <div className="design-images">
+            {featured.firstDesign.images.map((img) => (
+              <a href={img.src} target="_blank" rel="noreferrer" key={img.src}>
+                <img src={img.src} alt={img.alt} className="design-image" loading="lazy" />
+              </a>
+            ))}
+          </div>
+        </div>
         <div className="tag-row">
           {featured.skills.map((skill) => (
             <span className="tag" key={skill}>{skill}</span>
@@ -127,6 +153,20 @@ export default function Projects() {
                 ))}
               </ul>
             )}
+            {project.boards &&
+              project.boards.map((board) => (
+                <div className="board-block" key={board.name}>
+                  <h3 className="board-title">{board.name}</h3>
+                  <p className="board-note">{board.note}</p>
+                  <div className="design-images">
+                    {board.images.map((img) => (
+                      <a href={img.src} target="_blank" rel="noreferrer" key={img.src}>
+                        <img src={img.src} alt={img.alt} className="design-image" loading="lazy" />
+                      </a>
+                    ))}
+                  </div>
+                </div>
+              ))}
             {project.images && (
               <div className="design-images">
                 {project.images.map((img) => (

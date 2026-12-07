@@ -516,3 +516,7 @@
   display: block;
 }
 @media (max-width: 720px) { .design-images { grid-template-columns: 1fr; } }
+
+.board-block { margin: 6px 0 14px; }
+.board-title { color: var(--text); font-size: 1rem; margin: 10px 0 4px; }
+.board-note { color: var(--text-muted); font-size: 0.92rem; margin: 0 0 8px; }
