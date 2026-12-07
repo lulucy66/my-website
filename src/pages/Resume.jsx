@@ -36,8 +36,8 @@ export default function Resume() {
             panel (see <Link to="/projects">Projects</Link>).
           </li>
           <li>
-            Courses include Microcontrollers, Electronic Manufacturing, Engineering Management, Electronic
-            Fundamentals, Electronic Principles, Mathematics, Engineering Drawing and Python Programming.
+            Relevant courses: Electronics 1 &amp; 2, Microcontrollers 1 &amp; 2, Electronic Manufacturing, Computer
+            Programming 1 &amp; 2, Introduction to Networks, Engineering Management.
           </li>
           <li>Maintained marks above 80% across both years; ranked among the top students in the class.</li>
         </ul>
