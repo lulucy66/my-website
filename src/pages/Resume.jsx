@@ -95,6 +95,8 @@ export default function Resume() {
           <dd>Multimeter, oscilloscope, bench power supply, LTspice simulation, 3D printing</dd>
           <dt>Software</dt>
           <dd>Altium Designer, LTspice, VS Code, Excel, engineering drawing tools</dd>
+          <dt>Languages</dt>
+          <dd>English, Mandarin Chinese</dd>
           <dt>Soft Skills</dt>
           <dd>Team leadership, culture building, interpersonal communication, adaptability</dd>
         </dl>
