@@ -39,7 +39,7 @@ export default function Resume() {
             Courses include Microcontrollers, Electronic Manufacturing, Engineering Management, Electronic
             Fundamentals, Electronic Principles, Mathematics, Engineering Drawing and Python Programming.
           </li>
-          <li>Passed first-year core courses with marks above 80%; ranked among the top students in the class.</li>
+          <li>Maintained marks above 80% across both years; ranked among the top students in the class.</li>
         </ul>
       </section>
 
@@ -49,15 +49,13 @@ export default function Resume() {
         <p className="entry-title">HomeGuard: Home Security &amp; Fire Safety System | Final Project, 2026</p>
         <ul>
           <li>Designed a custom PCB in Altium Designer, had it manufactured by JLCPCB, then soldered, assembled and tested it.</li>
-          <li>ESP32 reads motion, gas/smoke, flame and temperature/humidity sensors; drives an LCD, buzzer alarm and relay-controlled fan.</li>
-          <li>ESP32-CAM snapshots on alarm, Telegram alerts to phone and a Python Flask web dashboard.</li>
-          <li>Designed the 3D-printed enclosure and demonstrated the working system live at the final presentation.</li>
+          <li>Integrated motion, gas, flame and temperature sensors with camera snapshots, Telegram phone alerts and a Flask web dashboard.</li>
+          <li>Designed the 3D-printed enclosure and demonstrated the working system live to the assessment panel.</li>
         </ul>
 
         <p className="entry-title">PCB Design and Soldering Practice | Course Labs</p>
         <ul>
-          <li>Drew schematics and PCB layouts in Altium for a CP2102 USB-to-UART adapter and a USB-to-RS-232 console adapter (RJ45).</li>
-          <li>Hand-soldered a surface-mount practice board with fine-pitch QFP chips, SOIC ICs and small SMD parts.</li>
+          <li>Altium PCB layouts for USB-to-UART and USB-to-RS-232 adapters; hand-soldered fine-pitch QFP and SOIC SMD parts.</li>
         </ul>
       </section>
 
