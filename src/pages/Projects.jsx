@@ -57,6 +57,16 @@ const projects = [
     skills: ['Altium Designer', 'Schematic Capture', 'PCB Layout'],
   },
   {
+    title: 'SMD Soldering Practice',
+    tag: 'Hands-on · Soldering',
+    description:
+      'Hand-soldered surface-mount practice board: ten fine-pitch QFP chips, an NE555 timer and a CD4017 counter in SOIC packages, plus small SMD resistors, capacitors and LEDs.',
+    images: [
+      { src: '/smd-soldering.jpg', alt: 'Hand-soldered SMD practice board with ten QFP chips, NE555 and CD4017 ICs and a row of LEDs' },
+    ],
+    skills: ['SMD Soldering', 'Fine-pitch QFP', 'SOIC Packages'],
+  },
+  {
     title: 'Simple Amplifier Design',
     tag: 'Course Lab',
     description:
