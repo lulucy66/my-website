@@ -500,3 +500,19 @@
 
 .presentation-media { max-width: 640px; margin: 0 0 18px; }
 .presentation-media .project-video { max-height: none; aspect-ratio: 16 / 9; }
+
+.project-grid { grid-template-columns: 1fr; }
+.design-images {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 4px 0 12px;
+}
+.design-image {
+  width: 100%;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--card-border);
+  background: #fff;
+  display: block;
+}
+@media (max-width: 720px) { .design-images { grid-template-columns: 1fr; } }

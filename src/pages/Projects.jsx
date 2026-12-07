@@ -25,6 +25,22 @@ const featured = {
 
 const projects = [
   {
+    title: 'CP2102 USB-to-UART Adapter Board',
+    tag: 'PCB Design · DE5414',
+    description:
+      'A compact USB-to-serial adapter built around the Silicon Labs CP2102 chip, which lets a computer talk to microcontrollers such as an ESP32 or Arduino. I drew the schematic and laid out the board in Altium Designer for my Electronic Manufacturing course.',
+    highlights: [
+      'Protection diodes on the USB data lines, power rails and TX/RX pins to guard against electrostatic discharge.',
+      'Decoupling capacitors placed close to the chip, and a ground pour across the board for a clean, low-noise return path.',
+      'Clearly labelled 5-pin header (3V3, GND, TXD, RXD, 5V) so it connects easily to any microcontroller board.',
+    ],
+    images: [
+      { src: '/cp2102-schematic.png', alt: 'Altium schematic of the CP2102 USB-to-UART adapter with USB connector, protection diodes and output header' },
+      { src: '/cp2102-pcb.png', alt: 'Altium PCB layout of the CP2102 adapter board with USB connector on the left and 5-pin header on the right' },
+    ],
+    skills: ['Altium Designer', 'Schematic Capture', 'PCB Layout', 'USB / UART', 'ESD Protection'],
+  },
+  {
     title: 'Simple Amplifier Design',
     tag: 'Course Lab',
     description:
@@ -103,6 +119,22 @@ export default function Projects() {
               <span className="pill">{project.tag}</span>
             </div>
             <p>{project.description}</p>
+            {project.highlights && (
+              <ul className="highlight-list">
+                {project.highlights.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+            )}
+            {project.images && (
+              <div className="design-images">
+                {project.images.map((img) => (
+                  <a href={img.src} target="_blank" rel="noreferrer" key={img.src}>
+                    <img src={img.src} alt={img.alt} className="design-image" loading="lazy" />
+                  </a>
+                ))}
+              </div>
+            )}
             <div className="tag-row">
               {project.skills.map((skill) => (
                 <span className="tag" key={skill}>{skill}</span>
